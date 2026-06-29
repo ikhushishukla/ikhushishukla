@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Khushi Shukla 👋
 
-<!--
-**ikhushishukla/ikhushishukla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ #A student in B.Tech Computer Science & Data Science
 
-Here are some ideas to get you started:
+ #Currently learning Python and building problem-solving skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ #Interested in building small projects and improving fundamentals
+
+#learning step by step with consistency
+
+ ##Exploring software development through practice
+ about me:
+-> Curious about how things work
+-> Always trying to improve
+-> Open to learning new things
+-> Enjoys structured thinking and logic
